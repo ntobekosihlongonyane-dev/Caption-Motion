@@ -56,6 +56,24 @@ python -m unittest discover -s tests -v
 node --check static/app.js
 ```
 
+## Deploy to Streamlit Community Cloud
+
+The repository includes `streamlit_app.py`, a cloud entrypoint that reuses the
+same face-safe popup renderer and MP4 exporter as the local FastAPI Studio.
+
+1. Push this repository to GitHub.
+2. Open [share.streamlit.io](https://share.streamlit.io/) and sign in with the
+   GitHub account that owns `ntobekosihlongonyane-dev/Caption-Motion`.
+3. Choose **New app**, select the `main` branch, and set **Main file path** to
+   `streamlit_app.py`.
+4. Deploy. The first transcription downloads the selected Whisper model into
+   the temporary cloud runtime; later runs in the same runtime reuse it.
+
+Streamlit sessions use temporary storage, so uploaded footage and exports are
+session-scoped. Do not place credentials in the repository; use Streamlit
+Secrets only if a future integration needs them. The local FastAPI workflow is
+unchanged and remains available through `run.py`.
+
 Tests cover bilingual infographic rules, complete spoken-phrase coverage, spoken-number metrics, scene timing, caption grouping, headroom geometry, API validation, rendering of every graphic family and theme, and actual FFmpeg export with audio preservation.
 
 Upstream implementation references: [Faster Whisper](https://github.com/SYSTRAN/faster-whisper), [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg).
