@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+  <g id="feature">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="12,2 22,10 19,21 5,21 2,10 12,2" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,10 22,10" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="7,10 12,21 17,10" />
+  </g>
+  <g id="calendar">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="4,5 20,5 20,21 4,21 4,5" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="4,10 20,10" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="8,2 8,7" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="16,2 16,7" />
+  </g>
+  <g id="person">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="4,21 4,18 7,15 17,15 20,18 20,21" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="8,8 8,5 10,3 14,3 16,5 16,8 14,11 10,11 8,8" />
+  </g>
+  <g id="beds">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,17 2,6 5,6 5,12 20,12 22,15 22,19" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,17 22,17" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="7,12 7,9 12,9 14,12" />
+  </g>
+  <g id="baths">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,12 22,12 20,18 4,18 2,12" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="5,12 5,5 8,3 10,5" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="5,18 4,21" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="19,18 20,21" />
+  </g>
+  <g id="area">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="3,9 3,3 9,3" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="15,3 21,3 21,9" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="21,15 21,21 15,21" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="9,21 3,21 3,15" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="7,17 17,7" />
+  </g>
+  <g id="location">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="12,22 5,12 5,7 8,3 12,2 16,3 19,7 19,12 12,22" />
+    <circle stroke-width="1.5" cx="12" cy="9" r="2.1" />
+  </g>
+  <g id="kitchen">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="4,13 20,13 19,19 5,19 4,13" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,13 22,13" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="8,9 7,6 8,3" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="13,9 12,6 13,3" />
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="18,9 17,6 18,3" />
+  </g>
+  <g id="outdoor">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="2,20 9,10 13,15 17,9 22,20 2,20" />
+    <circle stroke-width="1.5" cx="15" cy="5" r="2.1" />
+  </g>
+  <g id="price">
+    <polyline stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="3,3 12,3 22,13 13,22 3,12 3,3" />
+    <circle stroke-width="1.5" cx="8" cy="8" r="2.1" />
+  </g>
+</svg>
