@@ -1,3 +1,13 @@
+---
+title: Motion Studio
+emoji: ✦
+colorFrom: green
+colorTo: gray
+sdk: gradio
+app_file: gradio_app.py
+pinned: false
+---
+
 # Motion — Caption Studio
 
 A local Python video editor for English and German speech, dissolving word-highlight captions, and automatic animated infographics. Built with FastAPI, Faster Whisper, OpenCV, Pillow, and FFmpeg. No paid API is required.
@@ -73,6 +83,13 @@ Streamlit sessions use temporary storage, so uploaded footage and exports are
 session-scoped. Do not place credentials in the repository; use Streamlit
 Secrets only if a future integration needs them. The local FastAPI workflow is
 unchanged and remains available through `run.py`.
+
+## Deploy as a Gradio Space
+
+`gradio_app.py` is also provided for Hugging Face Spaces. Create a new Space
+with the Gradio SDK, point it at this repository, and set the app file to
+`gradio_app.py`. The Space uses the same engine as the local editor and keeps
+uploaded footage in a temporary session workspace.
 
 Tests cover bilingual infographic rules, complete spoken-phrase coverage, spoken-number metrics, scene timing, caption grouping, headroom geometry, API validation, rendering of every graphic family and theme, and actual FFmpeg export with audio preservation.
 
