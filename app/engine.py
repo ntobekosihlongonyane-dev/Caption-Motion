@@ -103,12 +103,7 @@ def detect_faces(path, duration, progress=lambda _: None, *, scene_context=False
 @lru_cache(maxsize=2)
 def speech_model(size):
     from faster_whisper import WhisperModel
-    # Local Studio keeps the offline-first behaviour by default. Streamlit
-    # Cloud sets MOTION_LOCAL_ONLY=0 so the selected model can be downloaded
-    # once into the runtime cache on first use.
-    local_only = os.environ.get('MOTION_LOCAL_ONLY', '1').strip().lower() not in ('0', 'false', 'no')
-    return WhisperModel(size, device='cpu', compute_type='int8',
-                       local_files_only=local_only, cpu_threads=4)
+    return WhisperModel(size, device='cpu', compute_type='int8', local_files_only=True, cpu_threads=4)
 
 
 def decode_audio(path):
