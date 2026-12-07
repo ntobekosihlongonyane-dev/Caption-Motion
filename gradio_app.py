@@ -11,6 +11,8 @@ import copy
 import json
 import os
 import shutil
+import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -26,6 +28,20 @@ from app.main import Settings
 ROOT = Path(__file__).resolve().parent
 WORK_ROOT = Path(tempfile.gettempdir()) / "motion-studio-gradio"
 WORK_ROOT.mkdir(parents=True, exist_ok=True)
+
+
+def _ensure_runtime_dependencies() -> None:
+    """Make the entrypoint resilient on hosts that skip requirements.txt."""
+    try:
+        import cv2  # noqa: F401
+        import faster_whisper  # noqa: F401
+    except ImportError:
+        requirements = ROOT / "requirements.txt"
+        if requirements.exists():
+            subprocess.check_call([sys.executable, "-m", "pip", "install", "-r", str(requirements), "--quiet"])
+
+
+_ensure_runtime_dependencies()
 
 
 def _time(value: float) -> str:
